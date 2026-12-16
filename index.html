@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Gülcan Büyük Beden | Kadın Giyim • Sivas</title>
+<link rel="stylesheet" href="style.css"><link rel="icon" href="logo.png"></head><body>
+<div class="strip">Moda her bedende güzeldir</div>
+<header><button class="mobile" aria-label="Menü" data-icon="menu" onclick="panel('Menü',document.querySelector('nav').innerHTML)"></button><a href="./"><img class="logo" src="logo.png" alt="Gülcan Büyük Beden"></a>
+<nav><a href="#koleksiyon" onclick="filterBy('Tümü')">Yeni Gelenler</a><button onclick="categories()">Takımlar ﹀</button><button onclick="about()">Hakkımızda</button><button onclick="contact()">İletişim</button></nav>
+<div class="tools"><button data-icon="search" aria-label="Ara" onclick="searchBox()"></button><button data-icon="heart" aria-label="Favoriler" onclick="favorites()"></button><button aria-label="Sepet" onclick="basket()"><span data-icon="bag"></span><b id="count">0</b></button></div></header>
+<main><section id="hero"><div class="copy"><div class="eyebrow">Büyük Beden Koleksiyonu</div><h1 id="headline"></h1><a class="cta" href="#koleksiyon" id="discover">Koleksiyonu Keşfet <span data-icon="arrow"></span></a>
+<div class="controls"><button aria-label="Önceki" onclick="slide(-1)" data-icon="left"></button><span id="num"></span><progress max="3" value="1"></progress>03<button aria-label="Sonraki" onclick="slide(1)" data-icon="right"></button></div></div>
+<button id="first"></button><button id="second"></button></section>
+<section id="koleksiyon"><div class="row"><h2>Yeni Gelenler</h2><div id="filters"></div></div><div id="grid"></div></section></main>
+<footer><img class="logo" src="logo.png" alt="Gülcan Büyük Beden"><button onclick="about()">Hakkımızda</button><button onclick="contact()">Sivas Mağazası</button><a href="https://www.instagram.com/gulcanbuyukbedensivas/" target="_blank" rel="noopener">Instagram ↗</a><small>Demo mağaza · Fiyat ve bedenler örnektir.</small></footer>
+<dialog id="drawer"><div class="row"><h2 id="title"></h2><button aria-label="Kapat" onclick="drawer.close()" data-icon="close"></button></div><div id="content"></div></dialog>
+<script src="app.js"></script></body></html>
